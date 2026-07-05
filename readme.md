@@ -99,9 +99,6 @@ POST /api/auth/register
 ```http
 POST /api/auth/login
 ```
-
----
-
 ### User
 
 #### Get Profile
